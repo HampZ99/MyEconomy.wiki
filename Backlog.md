@@ -1,4 +1,4 @@
-##User Stories
+## User Stories
 
 * Som användare vill jag kunna lägga till mina utgifter för att enklare ha koll på min ekonomi.
 * Som användare vill jag ha en dashboard för att få en översikt över appen.
