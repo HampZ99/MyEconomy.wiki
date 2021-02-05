@@ -10,4 +10,5 @@
 * Som användare vill jag att man kan ändra valuta på appen för att kunna se sin ekonomi i andra valutor.
 * Som användare vill jag ha en budget sida för att kunna skapa egna budgets.
 * Som användare vill jag kunna lägga till notiser för att kunna påminna mig om utgifter/budgets.
-* Som användare vill jag kunna redigera min budget för att höja eller minska.
+* Som användare vill jag kunna redigera min budget för att kunna balancera budgeten.
+* Som användare vill jag kunna kolla börsen för att kunna hålla koll på mina investeringar.
